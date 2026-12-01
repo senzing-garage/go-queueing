@@ -8,7 +8,7 @@ require (
 	github.com/aws/aws-sdk-go-v2/service/sqs v1.52.11
 	github.com/rabbitmq/amqp091-go v1.16.0
 	github.com/roncewind/go-util v0.0.5
-	github.com/senzing-garage/go-helpers v0.7.0
+	github.com/senzing-garage/go-helpers v0.8.0
 	github.com/senzing-garage/go-logging v1.6.0
 	github.com/senzing-garage/sz-sdk-go v0.16.0
 	github.com/sourcegraph/conc v0.3.0
@@ -30,6 +30,6 @@ require (
 	github.com/aws/smithy-go v1.28.8 // indirect
 	github.com/senzing-garage/go-messaging v1.6.0 // indirect
 	go.uber.org/multierr v1.11.0 // indirect
-	go.yaml.in/yaml/v3 v3.0.5 // indirect
-	golang.org/x/exp v0.0.0-20261007192929-f45ad48fbe92 // indirect
+	go.yaml.in/yaml/v3 v3.0.6 // indirect
+	golang.org/x/exp v0.0.0-20261109185158-a52e3aef5920 // indirect
 )
