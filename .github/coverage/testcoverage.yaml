@@ -7,10 +7,6 @@
 # of profile files, e.g., 'cover_unit.out,cover_integration.out'.
 profile: cover.out
 
-# (optional; but recommended to set)
-# When specified reported file paths will not contain local prefix in the output
-local-prefix: "github.com/org/project"
-
 # Holds coverage thresholds percentages, values should be in range [0-100]
 threshold:
   # (optional; default 0)
@@ -32,7 +28,7 @@ threshold:
 # override rules should be listed in order from specific to more general rules.
 #override:
 # Increase coverage threshold to 100% for `foo` package
-# (default is 80, as configured above in this example)
+# (overrides the thresholds configured above)
 #- threshold: 100
 #  path: ^pkg/lib/foo$
 
